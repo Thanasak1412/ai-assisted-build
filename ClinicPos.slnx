@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClinicPos.Api.IntegrationTests/ClinicPos.Api.IntegrationTests.csproj" />
+  <Project Path="ClinicPos.Api/ClinicPos.Api.csproj" />
+</Solution>

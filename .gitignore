@@ -1,0 +1,36 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+
+# .NET
+**/bin/
+**/obj/
+**/TestResults/
+*.user
+*.suo
+
+# Node / Next.js
+**/node_modules/
+**/.next/
+**/coverage/
+**/dist/
+**/.turbo/
+
+# Docker
+**/.docker/
+
+# Misc
+*.tmp
+*.temp
